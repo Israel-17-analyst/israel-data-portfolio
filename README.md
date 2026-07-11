@@ -22,12 +22,15 @@ End-to-end pipeline project: Python web scraper → data cleaning → Power BI v
 **Skills demonstrated:** Web scraping, data cleaning and quality assessment, pipeline thinking, analytically honest visualisation.
 
 ## Skills & Tools
-
+- SQL 
+- Excel for cleaning and statistics
+- Google sheet and power point for presentation
 - Power BI Desktop (DAX measures, calculated columns, slicers, maps, forecasting)
 - Python (requests, BeautifulSoup, pandas — data scraping and cleaning)
 - Data quality assessment and documented exclusion decisions
 - Dashboard design for non-technical stakeholders
 - Translating data findings into business recommendations
+
 
 ## Let's Connect
 
