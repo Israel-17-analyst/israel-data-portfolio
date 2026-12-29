@@ -157,30 +157,6 @@ a { color: inherit; text-decoration: none; }
 .project-link { display: inline-flex; align-items: center; gap: 14px; margin-top: 26px; font-size: 13px; font-weight: 800; }
 .project-link span { font-size: 18px; }
 
-.dashboard-preview {
-  height: 100%;
-  position: relative;
-  background: linear-gradient(135deg,#b4a76c,#183e34 65%,#0d241d);
-  color: white;
-  overflow: hidden;
-}
-.dashboard-title { position: absolute; top: 36px; left: 38px; z-index: 2; }
-.dashboard-title span { display: block; color: #b9df62; font-size: 10px; letter-spacing: .18em; }
-.dashboard-title strong { display: block; margin-top: 5px; font-family: "Manrope"; font-size: 22px; }
-.map-shape {
-  position: absolute; width: 280px; height: 300px; left: 50%; top: 95px;
-  transform: translateX(-38%) rotate(-8deg);
-  border-radius: 42% 58% 66% 34% / 48% 38% 62% 52%;
-  background: rgba(185,223,98,.15);
-  border: 1px solid rgba(185,223,98,.38);
-  box-shadow: inset 20px 10px 40px rgba(185,223,98,.12);
-}
-.pin { position: absolute; width: 12px; height: 12px; border-radius: 50%; background: #d9ef91; box-shadow: 0 0 16px #d9ef91; }
-.pin-a { left: 36%; top: 25%; }.pin-b { left: 65%; top: 43%; }.pin-c { left: 48%; top: 68%; }.pin-d { left: 22%; top: 54%; }
-.outbreak-kpis { position: absolute; left: 38px; bottom: 34px; display: flex; gap: 10px; }
-.outbreak-kpis div { width: 105px; height: 76px; padding: 13px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16); backdrop-filter: blur(8px); }
-.outbreak-kpis small { display: block; color: #cbd7cf; font-size: 9px; }.outbreak-kpis strong { display: block; margin-top: 5px; font-family: "Manrope"; font-size: 21px; }
-
 .skills-section { background: var(--ink); color: white; padding-block: 100px; }
 .skills-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 100px; }
 .eyebrow.light { color: #ccd5cf; }.eyebrow.light span { background: var(--lime); }
@@ -250,9 +226,6 @@ footer { background: #0e1914; color: white; padding-block: 38px; }
   .project-card-featured .project-image, .project-image { height: 290px; }
   .project-card-featured .project-copy, .project-copy { padding: 24px; }
   .project-card-featured .project-copy h3 { font-size: 27px; }
-  .outbreak-kpis { left: 20px; bottom: 20px; }.outbreak-kpis div { width: 88px; }
-  .dashboard-title { left: 20px; }
-  .map-shape { width: 250px; height: 250px; left: 55%; }
   .skills-section { padding-block: 76px; }
   .skills-heading h2 { font-size: 40px; }
   .about { grid-template-columns: 1fr; gap: 38px; }
