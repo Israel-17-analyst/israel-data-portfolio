@@ -11,7 +11,7 @@ Power BI dashboard tracking disease case burden across all 36 Nigerian states pl
 
 **Skills demonstrated:** Geographic data visualisation, time-series analysis, forecasting, demographic breakdown, data quality assessment.
 
-### 2. [Scale-Model Collectibles Sales Performance Dashboard](./shipping-sales-performance-dashboard)
+### 2. [Sales Performance Analysis Dashboard](./shipping-sales-performance-dashboard)
 Power BI dashboard analysing 3 years of revenue data (2003–2005) for a collectibles distributor across 19 countries and 7 product lines. Identified a consistent Q4 seasonality pattern and correctly diagnosed a data coverage gap that was initially mistaken for business decline.
 
 **Skills demonstrated:** Revenue trend analysis, seasonality detection, regional and product breakdowns, critical data interpretation.
