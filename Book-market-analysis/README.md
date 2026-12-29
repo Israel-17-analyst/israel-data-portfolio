@@ -18,8 +18,6 @@ The top 5 categories — Nonfiction (110), Sequential Art (75), Fiction (65), Yo
 10 of 48 categories contain only a single book each, indicating a heavily concentrated platform with a significant long tail of niche genres
 Nonfiction is the dominant category with 110 books — nearly 1.5x the second largest category
 Sequential Art (comics, graphic novels, manga) is the second largest category at 75 books — ahead of Fiction and Young Adult, which is non-obvious without category-level analysis
-No books are priced under £10 — the platform has no budget tier (note: prices are randomly assigned by the source site and carry no real market meaning)
-
 
 What Was Excluded and Why
 Average Price KPI — randomly assigned by source site, not real market data
